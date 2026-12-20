@@ -110,7 +110,7 @@ My learning path is organized into three main phases.
 
 ---
 
-## 🚀 Diploma Projects
+## 🚀Projects
 
 The diploma curriculum includes three major projects designed to apply backend development concepts.
 
