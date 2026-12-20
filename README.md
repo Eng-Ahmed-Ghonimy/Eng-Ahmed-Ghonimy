@@ -1,11 +1,11 @@
-
+ 
 <div align="center">
 
-# Hi 👋, I'm Ahmed
+# 👋 Hi, I'm Ahmed Ibrahim
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=9B72F5&center=true&vCenter=true&width=650&lines=Backend+Development+Learner;C%23+%7C+.NET+Developer+in+Progress;ASP.NET+Core+%7C+Web+API;Building+Scalable+Backend+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=9B72F5&center=true&vCenter=true&width=700&height=80&lines=Backend+Developer+in+Progress;C%23+%7C+.NET+%7C+ASP.NET+Core;Learning+to+Build+Scalable+Systems;Turning+Ideas+into+Backend+Solutions)](https://git.io/typing-svg)
 
-### Backend Development | C# | .NET
+**Backend Development | C# | .NET | ASP.NET Core**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Eng--Ahmed--Ghonimy-181717?style=for-the-badge&logo=github)](https://github.com/Eng-Ahmed-Ghonimy)
 
@@ -15,165 +15,86 @@
 
 ## 👨‍💻 About Me
 
-I'm an aspiring Backend Developer currently building my skills in
-**C#, .NET, and ASP.NET Core**.
+I'm a Computer Science student passionate about Backend Development and building reliable, scalable applications.
 
-I'm focusing on understanding how to design, build, test, and deploy
-real-world backend applications.
+Currently, I'm focusing on improving my backend engineering skills through a Full-Stack .NET Engineering Diploma, hands-on projects, and continuous learning.
 
-My current learning journey includes:
+My main interests include:
+
+- Backend Development using C# and .NET.
+- Designing and building RESTful APIs.
+- Database Design and Optimization.
+- Software Architecture and Design Patterns.
+- Writing clean, maintainable, and scalable code.
+- Understanding how real-world systems work.
+
+I'm always looking for opportunities to learn, build, and improve my engineering skills.
+
+---
+
+## 🎯 Current Learning Journey
+
+I'm currently working through a structured .NET Engineering Diploma covering:
 
 - C# Programming and Object-Oriented Programming.
+- Data Structures and Algorithms.
 - SOLID Principles and Design Patterns.
-- SQL & NoSQL Databases.
-- ASP.NET Core and Web API Development.
-- Clean Architecture and Software Design.
-- Docker, Azure, and CI/CD.
-
-My goal is to build maintainable, scalable, and production-ready backend systems.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Programming Language & Framework
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode)](https://skillicons.dev)
-
-</div>
-
-### Databases & Data Access
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=sqlserver,mongodb,postgres,redis)](https://skillicons.dev)
-
-</div>
-
-### Architecture, DevOps & Tools
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=docker,azure,github,githubactions,git)](https://skillicons.dev)
-
-</div>
-
-**Currently exploring:**
-
-`Entity Framework Core` · `Dapper` · `ADO.NET` · `RabbitMQ` ·
-`MediatR` · `SignalR` · `Hangfire` · `Serilog`
+- SQL Server and Database Design.
+- Entity Framework Core and Dapper.
+- ASP.NET Core Web API.
+- Clean Architecture.
+- CQRS and MediatR.
+- Redis and RabbitMQ.
+- Docker and Cloud Technologies.
+- Software Testing and System Design.
 
 ---
 
-## 📚 Backend Development Learning Roadmap
+## 🛠️ Technologies & Tools
 
-My learning path is organized into three main phases.
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,python,java,js" />
+</p>
 
-### Phase 01 — Language & Architecture Foundations
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet,visualstudio,postman" />
+</p>
 
-| # | Module | Topics |
-|---|---|---|
-| 01 | Software Engineering Essentials | Agile, Scrum, Git, GitHub, SRS |
-| 02 | C# Programming Foundations | C# Syntax, Memory Model, Control Flow |
-| 03 | C# OOP | Classes, Inheritance, Polymorphism, Abstraction, Interfaces |
-| 04 | SOLID Principles | SRP, OCP, LSP, ISP, DIP |
-| 05 | Design Patterns | Practical Software Design Patterns |
-| 06 | Advanced C# | Generics, Delegates, Async/Await, xUnit, Moq |
-| 07 | LINQ | Querying Collections and Data |
-| 08 | SQL & NoSQL Databases | SQL Server, Query Optimization, MongoDB |
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+</p>
 
-### Phase 02 — Web, Architecture & Cloud
+### Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
+</p>
 
-| # | Module | Topics |
-|---|---|---|
-| 09 | Data Access | ADO.NET, Dapper, EF Core |
-| 10 | .NET Fundamentals | Middleware, Routing, DI, Logging |
-| 11 | Software Testing | Unit Testing, Integration Testing, CI |
-| 12 | DineOps Pro | MVC, Identity, SignalR, Hangfire |
-| 13 | Minimal APIs | Lightweight HTTP APIs |
-| 14 | E-Learning Platform API | CQRS, MediatR, Redis, RabbitMQ, Clean Architecture |
-| 15 | Software Architectures | N-Tier, Clean, Vertical Slice, Modular Monolith |
-| 16 | Domain-Driven Design | Bounded Contexts, Aggregates, Domain Events |
-
-### Phase 03 — DevOps, Cloud & Graduation
-
-| # | Module | Topics |
-|---|---|---|
-| 17 | Docker | Dockerfiles, Multi-stage Builds, Docker Compose |
-| 18 | Microsoft Azure | App Service, Container Apps, Azure SQL, Blob Storage, Key Vault |
-| 19 | System Design | Load Balancing, Caching, Sharding, Messaging, Microservices |
-| 20 | CI/CD | GitHub Actions, Automated Build, Test & Deployment |
-| 21 | AI for Developers | GitHub Copilot, Claude, Cursor, Prompt Engineering |
-| 22 | Graduation Project | Build, Dockerize, Deploy & Present |
-
----
-
-## 🚀Projects
-
-The diploma curriculum includes three major projects designed to apply backend development concepts.
-
-### 01 — DineOps Pro
-
-**Restaurant Management System**
-
-Technologies and concepts:
-
-- ASP.NET Core MVC
-- Razor Views
-- ASP.NET Identity
-- Role-Based Authentication
-- N-Tier Architecture
-- SignalR
-- Hangfire
-- SQL Server
-
-### 02 — E-Learning Platform API
-
-**Flagship Backend API Project**
-
-Technologies and concepts:
+### Currently Exploring
 
 - ASP.NET Core Web API
+- Entity Framework Core
 - Clean Architecture
-- CQRS & MediatR
-- FluentValidation
-- Result Pattern
-- Redis Caching
-- PostgreSQL
-- Azure Blob Storage
+- Redis
 - RabbitMQ
-- Quartz.NET
-- Polly
-- Serilog
-
-### 03 — Graduation Project
-
-**Full-Scale Backend Application**
-
-Focus areas:
-
-- Layered / Clean Architecture
-- Domain-Driven Design
-- Docker
-- Microsoft Azure
-- CI/CD Pipeline
-- System Deployment
+- System Design
+- Cloud & DevOps Fundamentals
 
 ---
 
-## 🏗️ Backend Concepts I'm Focusing On
+## 📌 Featured Projects
 
-- Writing clean and maintainable code.
-- Applying SOLID Principles.
-- Designing RESTful APIs.
-- Working with relational and NoSQL databases.
-- Implementing Authentication and Authorization.
-- Understanding software architecture trade-offs.
-- Writing Unit and Integration Tests.
-- Building scalable backend applications.
-- Deploying applications using Docker and Azure.
+I'm continuously working on projects to apply what I learn and improve my development skills.
+
+Check out my repositories:
+
+<p align="center">
+  <a href="https://github.com/Eng-Ahmed-Ghonimy?tab=repositories">
+    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
@@ -181,15 +102,11 @@ Focus areas:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Eng-Ahmed-Ghonimy&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Eng-Ahmed-Ghonimy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eng-Ahmed-Ghonimy&layout=compact&theme=tokyonight&hide_border=true" />
 
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Eng-Ahmed-Ghonimy&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+<img width="70%" src="https://streak-stats.demolab.com?user=Eng-Ahmed-Ghonimy&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -199,7 +116,19 @@ Focus areas:
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/Eng-Ahmed-Ghonimy/Eng-Ahmed-Ghonimy/output/github-contribution-grid-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/Eng-Ahmed-Ghonimy/Eng-Ahmed-Ghonimy/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Eng-Ahmed-Ghonimy">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
@@ -207,8 +136,8 @@ Focus areas:
 
 <div align="center">
 
-### Building. Learning. Improving. 🚀
+### 💡 Always Learning. Always Building. Always Improving.
 
-Thanks for visiting my profile!
+*Thanks for visiting my profile!*
 
 </div>
